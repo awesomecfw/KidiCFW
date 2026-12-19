@@ -3,6 +3,8 @@
 # KidiCFW
 Multiple exploits for the DX2/DX3 Kidizoom Watch.
 
+FIRST EXPLOIT FOUND! Our team has found out a way to load custom apps on the DX3!
+
 # WhoAreUs?
 We are a group of people trying to find exploits for a watch that we all remember from our childhood.
 
@@ -10,7 +12,7 @@ We are a group of people trying to find exploits for a watch that we all remembe
 Yes its done, will release the tutorial how to flash but os not made properly :( (early november the os is going to be made)
 
 # Contributors:
-- tommyfart.dll
+- meimei
 - lucidity233
 - MikeNiteMii
 - NoxiX03
